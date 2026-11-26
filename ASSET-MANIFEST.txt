@@ -11,7 +11,7 @@ Present in this package:
 - commercial-scripts/index.html
 - tvc-scripts/index.html
 - videos/index.html
-- assets/og-preview.svg
+- assets/og-preview.png
 
 Referenced but NOT present in the current upload:
 - 29 written/conceptualized image files listed on the Written & Conceptualized page
