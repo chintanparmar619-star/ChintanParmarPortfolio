@@ -11,7 +11,6 @@ Present in this package:
 - commercial-scripts/index.html
 - tvc-scripts/index.html
 - videos/index.html
-- Chintan_Parmar_Resume.pdf
 - assets/og-preview.svg
 
 Referenced but NOT present in the current upload:

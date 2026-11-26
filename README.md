@@ -4,13 +4,13 @@ This is the complete portfolio website package.
 
 ## Sections
 - Case Studies / Campaigns
-- Written & Conceptualized
+- Written & Conceptualised
 - Commercial Scripts
 - TVC Scripts
 - Videos
 
 ## Latest additions
-- All currently supplied Written & Conceptualized creative images are included in `assets/written-conceptualised/` and displayed on the Written & Conceptualized page.
+- All currently supplied Written & Conceptualised creative images are included in `assets/written-conceptualised/` and displayed on the Written & Conceptualised page.
 - The newly supplied Gujarat Elections 2022 voter-awareness creative is included as `assets/gujarat-elections-2022/creative-06.jpg` and displayed in the voter campaign case study.
 
 ## Open
